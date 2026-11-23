@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+- **Talent routes now live inside the `highly_skilled_employment` type** (renamed in the UI to "Highly skilled & talent"; the slug is unchanged, so no page, anchor or RU hash migration). One table row per country, talent routes as separate subsections with their own official source. SCHEMA, glossary, program page and RU labels updated.
+- **Serbia:** added the talent category (holder of a Serbian diploma-recognition decision), the investor category (≥ €50,000 on a Serbian bank account) and the science-park startup route, all from the Government Uredba under Law on Foreigners Art. 40(4). Investment residency was previously listed as "Not available". Whether the Uredba is unchanged after the 2023 amendments is flagged as a watch item.
+- **Talent routes added** from official pages: Australia National Innovation visa (858), Singapore ONE Pass, South Korea Top-Tier visa (expanded to science and technology on 1 Jun 2026), Malaysia Residence Pass-Talent, Türkiye Turquoise Card, Japan J-Skip (corrected: indefinite stay, not 5 years), Bahrain Golden Residency for Talented Individuals (source and documents).
+
 ### Fixed
 - **Mobile country table:** the COUNTRY header cell was pushed ~56px down onto the first row at widths up to 1240px (its sticky `top` offset survived the `position: static` override of the other header cells). The first header cell now keeps only the horizontal sticky.
 - **Turkey (user feedback via bot):** property-owner short-term residence corrected (≥ $200,000 appraised value since Oct 2023, own-use only, 25% foreigner-density closed neighborhoods, income proof, 1–2 year term); added the rental/tourist short-term residence route; removed duplicate `retired_residency` row. RU translation will refresh via `translate_ru.py --stale`.

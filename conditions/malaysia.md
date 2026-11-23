@@ -1,7 +1,7 @@
 ---
 title: Malaysia — Residency & Citizenship Conditions
 created: 2026-10-11
-updated: 2026-11-02
+updated: 2026-11-23
 extended_snapshot: 2026-10-12
 type: entity
 tags: [residence, citizenship, tax, it_friendly, clear_pathway, digital-nomad, retirement]
@@ -25,7 +25,7 @@ Malaysia's flagship residence program is Malaysia My Second Home (MM2H), restruc
 | investment_residency | MM2H (Platinum/Gold/Silver) | Fixed deposit US$1,000,000 / $500,000 / $150,000 | 20/15/5 yr | [[#investment-residency]] |
 | passive_income_residency | MM2H (residence on fixed deposit) | FD held in Malaysian bank; 50% withdrawable | 5–20 yr | [[#passive-income-residency]] |
 | digital_nomad_visa | DE Rantau Nomad Pass | Remote IT/digital work; ≥ US$24,000/yr income | 3–12 mo, renewable; 2-year extension available per Budget 2027 | [[#digital-nomad-visa]] |
-| highly_skilled_employment | Employment Pass I/II/III | Job offer; salary tiers (min RM5,000–30,000) | 1–5 yr | [[#highly-skilled-employment]] |
+| highly_skilled_employment | Employment Pass I/II/III / Residence Pass-Talent (RP-T) | Job offer; salary tiers (min RM5,000–30,000). RP-T (talent): skilled expatriates, up to 10 years | 1–5 yr | [[#highly-skilled-employment]] |
 | startup_entrepreneur | MTEP (Malaysia Tech Entrepreneur Programme) | Tech startup; 1-year pass | 1 yr, renewable | [[#startup-entrepreneur]] |
 | employment_residency | Employment Pass (PVP) | Job offer; employer-sponsored | 1–5 yr | [[#employment-residency]] |
 | student_residency | Student Pass | Enrollment in recognized institution | Course duration | [[#student-residency]] |
@@ -64,6 +64,13 @@ Malaysia's flagship residence program is Malaysia My Second Home (MM2H), restruc
 - **Duration / renewal**: 1–5 years.
 - **Official source**: https://www.imi.gov.my/
 - **Community verdict**: Works well — standard route.
+
+### Residence Pass-Talent (RP-T) (talent route, highly_skilled_employment)
+- **Official name**: Residence Pass-Talent (RP-T), administered by TalentCorp
+- **Conditions**: For skilled expatriates, to retain highly skilled foreign talent in Malaysia; eligibility criteria are set by TalentCorp (check the official page before applying). ^[https://www.talentcorp.com.my/our-initiatives/for-professionals/rpt]
+- **Duration / renewal**: Up to 10 years. ^[https://www.talentcorp.com.my/our-initiatives/for-professionals/rpt]
+- **Official source**: https://rpt.talentcorp.com.my/
+- **Community verdict**: Not yet assessed.
 
 ### startup_entrepreneur
 - **Official name**: MTEP (Malaysia Tech Entrepreneur Programme)

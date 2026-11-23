@@ -79,7 +79,7 @@ TERMS_SEED = {
     "investment_residency": "Инвестиционный ВНЖ", "citizenship_by_investment": "Гражданство за инвестиции",
     "passive_income_residency": "ВНЖ по пассивному доходу", "retired_residency": "ВНЖ для пенсионеров",
     "digital_nomad_visa": "Виза цифрового кочевника", "employment_residency": "ВНЖ по трудоустройству",
-    "highly_skilled_employment": "Высококвалифицированные специалисты", "startup_entrepreneur": "Стартап и предпринимательство",
+    "highly_skilled_employment": "Высококвалифицированные специалисты и таланты", "startup_entrepreneur": "Стартап и предпринимательство",
     "student_residency": "ВНЖ для студентов", "family_reunification": "Воссоединение семьи",
     "Official name": "Официальное название", "Conditions": "Условия", "Duration / renewal": "Срок и продление",
     "Path to citizenship": "Путь к гражданству", "Official source": "Официальный источник",

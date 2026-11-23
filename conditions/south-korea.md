@@ -1,7 +1,7 @@
 ---
 title: South Korea — Residency & Citizenship Conditions
 created: 2026-09-14
-updated: 2026-09-14
+updated: 2026-11-23
 extended_snapshot: 2026-10-13
 type: entity
 tags: [residence, citizenship, digital-nomad, investor-visa, strong_passport]
@@ -26,7 +26,7 @@ South Korea has a strong passport (top 3 in many rankings) and a structured immi
 | investment_residency | D-8 Corporate/Investor Visa | KRW 100,000,000 (min) investment; F-5 after KRW 500,000,000 + 5 jobs | 2 yr, renewable | [[#investment-residency]] |
 | passive_income_residency | Not available | No passive income route (F-5-13 overseas pension is closest) | — | [[#passive-income-residency]] |
 | digital_nomad_visa | Digital Nomad (Workation) F-1-D | 1–2× GNI income; permanent since June 30, 2026 | 1 yr, max 3 yr | [[#digital-nomad-visa]] |
-| highly_skilled_employment | E-7 Specially Designated Activities / E-7-1 points | Designated occupation; E-7-1 points-based; F-2/F-5 path | 2–3 yr | [[#highly-skilled-employment]] |
+| highly_skilled_employment | E-7 Specially Designated Activities / E-7-1 points / Top-Tier visa | Designated occupation; E-7-1 points-based; F-2/F-5 path. Top-Tier (talent): world-class researchers — F-2 on grant | 2–3 yr | [[#highly-skilled-employment]] |
 | startup_entrepreneur | D-8-4 Tech Startup Visa (OASIS) | KRW 100,000,000 investment or patent; designated startup | 2 yr | [[#startup-entrepreneur]] |
 | employment_residency | E-7 / E-9 (EPS) → F-2 → F-5 | Job offer; E-7-4 points for skilled workers | 2–3 yr | [[#employment-residency]] |
 | student_residency | D-2 Student → D-10 Job Seeking | University enrollment; D-10 for 6 mo–3 yr | Course + job search | [[#student-residency]] |
@@ -64,6 +64,14 @@ South Korea has a strong passport (top 3 in many rankings) and a structured immi
 - **Path to citizenship**: F-5 PR after 5 years continuous residence; citizenship after 5 years + TOPIK 4.
 - **Official source**: https://www.immigration.go.kr/
 - **Community verdict**: Works well (E-7-4 points track is the realistic path for skilled trades; F-5 endpoint reachable in ~5 years).
+
+### Top-Tier visa (talent route, highly_skilled_employment)
+- **Official name**: Top-Tier Visa Program (Ministry of Justice / Korea Immigration Service)
+- **Conditions**: Targets top-tier talent; expanded to science and technology (world-class scientists/researchers) effective 1 June 2026. ^[https://www.immigration.go.kr/bbs/moj/189/607927/artclView.do]
+- **Duration / renewal**: Resident (F-2) visa granted immediately with unrestricted employment; eligible to apply for permanent residency after 3 years. Spouse and minor children also get F-2; parents and domestic helpers get Family Visitor (F-1). Electronic visa issuance via Visa Portal / Hi Korea, processed within 2 weeks. ^[https://www.immigration.go.kr/bbs/moj/189/607927/artclView.do]
+- **Path to citizenship**: PR eligibility after 3 years (above); naturalization rules as for other residents.
+- **Official source**: https://www.immigration.go.kr/bbs/moj/189/607927/artclView.do (MOJ notice, 2026-06-30)
+- **Community verdict**: Not yet assessed.
 
 ### startup_entrepreneur
 - **Official name**: D-8-4 Technology Startup Visa (OASIS program)

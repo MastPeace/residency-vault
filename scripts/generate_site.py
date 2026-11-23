@@ -1686,7 +1686,7 @@ def build_glance(page):
 
 
 QA_ROWS = [("passive_income_residency", "Passive income / no work"), ("digital_nomad_visa", "Remote workers"),
-           ("investment_residency", "Investment"), ("highly_skilled_employment", "Skilled workers"),
+           ("investment_residency", "Investment"), ("highly_skilled_employment", "Skilled workers & talent"),
            ("startup_entrepreneur", "Founders"), ("retired_residency", "Retirees"),
            ("citizenship_by_investment", "Citizenship by investment")]
 QA_MAX = 5
@@ -2270,7 +2270,7 @@ PROG_ICONS = OrderedDict([
     ("retired-residency", ("🌴", "Retired")),
     ("digital-nomad-visa", ("💻", "Digital nomad")),
     ("employment-residency", ("💼", "Employment")),
-    ("highly-skilled-employment", ("🧠", "Highly skilled")),
+    ("highly-skilled-employment", ("🧠", "Highly skilled & talent")),
     ("startup-entrepreneur", ("🚀", "Startup / entrepreneur")),
     ("student-residency", ("🎓", "Student")),
     ("family-reunification", ("👨‍👩‍👧", "Family")),

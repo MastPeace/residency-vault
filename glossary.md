@@ -104,7 +104,7 @@ Each type has a comparison page across countries.
 - 🌴 [Retired residency](concepts/retired-residency.html): residence for pensioners with a foreign pension.
 - 💻 [Digital nomad visa](concepts/digital-nomad-visa.html): residence for people who work remotely for foreign clients or employers.
 - 💼 [Employment residency](concepts/employment-residency.html): residence tied to a local job offer.
-- 🧠 [Highly skilled employment](concepts/highly-skilled-employment.html): fast-track permits for qualified specialists, including the EU Blue Card.
+- 🧠 [Highly skilled & talent](concepts/highly-skilled-employment.html): fast-track permits for qualified specialists (EU Blue Card) and merit-based talent routes (e.g. UK Global Talent, Singapore ONE Pass, Korea Top-Tier visa).
 - 🚀 [Startup / entrepreneur](concepts/startup-entrepreneur.html): residence for founders and business owners.
 - 🎓 [Student residency](concepts/student-residency.html): residence for enrolled students.
 - 👨‍👩‍👧 [Family reunification](concepts/family-reunification.html): residence for relatives of a legal resident or citizen.

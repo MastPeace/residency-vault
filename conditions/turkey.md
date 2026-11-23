@@ -1,7 +1,7 @@
 ---
 title: Turkey — Turkey
 created: 2026-09-13
-updated: 2026-11-02
+updated: 2026-11-23
 extended_snapshot: 2026-10-13
 type: entity
 tags: [residence, citizenship, tax, citizenship-by-investment, popular_ru, strong_passport, yacht_captain]
@@ -27,7 +27,7 @@ Turkey operates one of the world's most popular **citizenship-by-investment** pr
 | investment_residency | Short-term residence (property owner) | Residential property worth ≥ $200,000 at purchase (appraisal report), used as own home | Up to 1–2 years, renewable | [#](#investment-residency) |
 | passive_income_residency | Short-term residence (tourist / rented home) | Rental contract for a home + health insurance + proof of means (~1.5× min. wage) | Up to 1 year, renewable | [#](#short-term-residence-rental) |
 | digital_nomad_visa | Not available | — | — | [#](#digital-nomad--it) |
-| highly_skilled_employment | Work permit (Çalışma İzni) | Employer sponsorship + job offer | 1 year, renewable | [#](#employment-residency) |
+| highly_skilled_employment | Turquoise Card (Turkuaz Kart) / Work permit (Çalışma İzni) | Turquoise Card (talent): assessed on education, experience, contribution to science/technology; work permit: employer sponsorship + job offer | 1 year, renewable (work permit) | [#](#employment-residency) |
 | startup_entrepreneur | Business residence | Registered business in Turkey | 1 year, renewable | [#](#startup--entrepreneur) |
 | employment_residency | Work permit (Çalışma İzni) | Employment contract | 1 year, renewable | [#](#employment-residency) |
 | student_residency | Student residence | Enrollment in Turkish institution | Duration of studies | [#](#student-residency) |
@@ -84,6 +84,15 @@ Turkey operates one of the world's most popular **citizenship-by-investment** pr
 - **Path to citizenship**: 5 years continuous residence + Turkish language.
 - **Official source**: [DGMM](https://en.goc.gov.tr/)
 - **Community verdict**: Mixed — work permits are quota-limited. Employer must demonstrate inability to fill position locally.
+
+### Turquoise Card (Turkuaz Kart) — talent route (highly_skilled_employment)
+
+- **Official name**: Turkuaz Kart (Turquoise Card), Ministry of Family and Labour / Social Security (International Labour Force Policy)
+- **Conditions**: Granted to foreigners whose application is found suitable according to education level, professional experience, contribution to science and technology, and the effect of their activity or investment on the economy and employment, with recommendations of the International Labour Force Policy Advisory Board. Target groups (Turkish page): highly qualified workforce; highly qualified investors; people contributing to scientific and technological development or regarded as strategic in science, industry and technology. ^[https://www.csgb.gov.tr/uigm/turkuaz-kart]
+- **Duration / renewal**: Not read from the official page — see source.
+- **Path to citizenship**: Not read from the official page.
+- **Official source**: [Turkuaz Kart — ÇSGB](https://www.csgb.gov.tr/uigm/turkuaz-kart)
+- **Community verdict**: Not yet assessed.
 
 ### Startup / Entrepreneur
 

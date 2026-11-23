@@ -1,7 +1,7 @@
 ---
 title: Serbia — Serbia
 created: 2026-09-13
-updated: 2026-09-13
+updated: 2026-11-23
 extended_snapshot: 2026-10-11
 type: entity
 tags: [residence, citizenship, tax, popular_ru, clear_pathway]
@@ -12,6 +12,8 @@ sources:
   - https://www.mup.gov.rs/wps/portal/en/information/Temporary+residence
   - https://legalclarity.org/serbia-citizenship-requirements-descent-and-naturalization
   - https://www.globalcitizensolutions.com/serbia-residence-permit
+  - https://www.parlament.gov.rs/upload/archive/files/lat/pdf/zakoni/13_saziv/630-23%20-%20Lat..pdf
+  - https://aktivasistem.com/uredbe/Uredba-O-Odredjivanju-Kategorija-Stranaca.pdf
 country_code: RS
 last_checked: 2026-11-23
 ---
@@ -24,11 +26,11 @@ Serbia is an EU candidate country (not yet a member). Passport ranks ~38th globa
 
 | Type | Official Program | Key Conditions | Duration | Detail |
 |------|-----------------|----------------|----------|--------|
-| investment_residency | Not available | — | — | — |
+| investment_residency | Investor category (Uredba, Sl. glasnik RS 13/2020) | Investment in an already-registered Serbian company (fixed/intangible assets); evidence: ≥ €50,000 on a Serbian bank account | Temporary residence, renewable | [#](#investor-category-uredba) |
 | passive_income_residency | Property ownership residence | Own real estate in Serbia (no minimum value specified) | 1 year, renewable | [#](#property-ownership-residence) |
 | digital_nomad_visa | Not available (de facto via business reg.) | — | — | [#](#digital-nomad--it) |
-| highly_skilled_employment | Single Permit (Jedinstvena dozvola) | Employment contract + employer sponsorship | 1 year, renewable | [#](#highly-skilled-employment) |
-| startup_entrepreneur | Business registration residence | Register Serbian LLC (DOO), deposit capital (~€1) | 1 year, renewable | [#](#startup--entrepreneur) |
+| highly_skilled_employment | Single Permit (Jedinstvena dozvola) / Talent category (Uredba) | Employment contract + employer sponsorship; or Serbian decision recognising a higher-education diploma (talent category) | 1 year, renewable | [#](#highly-skilled-employment) |
+| startup_entrepreneur | Business registration residence / Innovative startup category (Uredba) | Register Serbian LLC (DOO), deposit capital (~€1); startup route: innovation confirmed by a registered science-technology park | 1 year, renewable | [#](#startup--entrepreneur) |
 | employment_residency | Single Permit (Jedinstvena dozvola) | Job offer + work authorization | 1 year, renewable | [#](#employment-residency) |
 | student_residency | Student residence | Enrollment in accredited institution | Duration of studies | [#](#student-residency) |
 | family_reunification | Family reunification | Spouse/child of resident or citizen | 1 year, renewable | [#](#family-reunification) |
@@ -41,10 +43,29 @@ Serbia is an EU candidate country (not yet a member). Passport ranks ~38th globa
 
 - **Official name**: Privremeni boravak po osnovu osnivanja privrednog društva (Temporary residence based on company registration)
 - **Conditions**: Register a Serbian LLC (DOO); minimum share capital ~RSD 100 (~€1), though practical minimum is higher for bank account opening. No minimum turnover or employee requirement. ^[https://www.globalcitizensolutions.com/serbia-residence-permit]
+- **Innovative startup variant (Uredba)**: a separate category for foreigners who founded a Serbian company whose innovative activity is confirmed by a registered science-technology park (co-founded by the Republic, a province, Belgrade or a local government). Extension proof under Uredba Art. 4: employing a Serbian citizen, or ≥ RSD 1,000,000 business income, or continued confirmation by the park. ^[https://aktivasistem.com/uredbe/Uredba-O-Odredjivanju-Kategorija-Stranaca.pdf]
 - **Duration / renewal**: 1 year, renewable annually while company exists and taxes are filed.
 - **Path to citizenship**: Temporary residence (3 years) → permanent residence (3 years) → citizenship application. Total: ~6 years. ^[https://legalclarity.org/serbia-citizenship-requirements-descent-and-naturalization]
 - **Official source**: [Welcome to Serbia — Foreign Nationals' Portal](https://welcometoserbia.gov.rs/home)
 - **Community verdict**: Works well — most popular route for independent relocants. Business registration is quick (1–3 days). Main friction: bank account opening for non-residents. ^[https://www.globalcitizensolutions.com/serbia-residence-permit]
+
+### Investor category (Uredba) (investment_residency)
+
+- **Official name**: Privremeni boravak za strance koji vrše ulaganje u privredno društvo (category "investor" under the Government Uredba on categories of foreigners)
+- **Conditions**: Investment in an already-registered Serbian company, in fixed or intangible assets of that company. Evidence with the first application: confirmation or statement of at least €50,000 (or equivalent) held in a bank account at a Serbian-registered bank. General temporary-residence conditions of the Law on Foreigners also apply. ^[https://aktivasistem.com/uredbe/Uredba-O-Odredjivanju-Kategorija-Stranaca.pdf]
+- **Duration / renewal**: Temporary residence; extension needs category-specific proof (Uredba Art. 4).
+- **Path to citizenship**: Same temporary → permanent residence path as other grounds.
+- **Official source**: [Welcome to Serbia — Visa for investors](http://welcometoserbia.gov.rs/visa-for-investors); legal basis Law on Foreigners Art. 40(4) ^[https://www.parlament.gov.rs/upload/archive/files/lat/pdf/zakoni/13_saziv/630-23%20-%20Lat..pdf]
+- **Community verdict**: Not yet assessed.
+
+### Talent category (Uredba) (highly_skilled_employment)
+
+- **Official name**: Privremeni boravak, kategorija "talenat" (foreign talent) under the Government Uredba. Law on Foreigners Art. 40(4) names "foreign talents" as a category the Government may define.
+- **Conditions**: Credential-based: the foreigner holds a Serbian decision on professional recognition of a higher-education diploma (rešenje o profesionalnom priznavanju visokoškolske isprave). This is not an achievement/endorsement test like UK Global Talent. No employer sponsorship needed under this category. ^[https://aktivasistem.com/uredbe/Uredba-O-Odredjivanju-Kategorija-Stranaca.pdf]
+- **Duration / renewal**: Temporary residence; extension needs category-specific proof (Uredba Art. 4).
+- **Path to citizenship**: Same temporary → permanent residence path as other grounds.
+- **Official source**: Law on Foreigners Art. 40(4) ^[https://www.mup.gov.rs/wps/wcm/connect/9e10bf1d-79ad-4a50-a8c1-76b6afb0d6e9/Law+on+Foreigners+2023.pdf?CVID=pdNziNy&MOD=AJPERES]; Uredba (Sl. glasnik RS 13/2020, 69/2022) ^[http://demo.paragraf.rs/demo/combined/Old/t/t2022_06/SG_069_2022_002.htm]. No dedicated talent page found on welcometoserbia.gov.rs.
+- **Community verdict**: Not yet assessed.
 
 ### Property Ownership Residence (passive_income_residency / retired_residency)
 
@@ -56,6 +77,8 @@ Serbia is an EU candidate country (not yet a member). Passport ranks ~38th globa
 - **Community verdict**: Works well — straightforward if you own property. No minimum value makes it accessible.
 
 ### Highly Skilled Employment / Employment Residency
+
+See also the employer-free Talent category (Uredba) described above.
 
 - **Official name**: Jedinstvena dozvola za boravak i rad (Single Permit for residence and work)
 - **Conditions**: Valid employment contract with a Serbian employer. Employer must justify hiring a foreign national. Combined residence + work authorization. ^[https://welcometoserbia.gov.rs/residence-and-work-permit]
@@ -120,7 +143,7 @@ Expats report generally smooth processes. Main complaints: bureaucratic delays, 
 
 - **Last monitored**: 2026-11-23
 - **Recent changes**: Single Permit system operational. Online application portal (Foreign Nationals' Portal) functioning.
-- **Watch items**: EU accession progress. Potential changes to 3-year temporary residence requirement.
+- **Watch items**: Whether the Uredba categories (talent, investor, startup) are unchanged after the 2023 Law on Foreigners amendments (in force 1 Feb 2024) — not re-verified. EU accession progress. Potential changes to 3-year temporary residence requirement.
 
 ## Country Snapshot
 

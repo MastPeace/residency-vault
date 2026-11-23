@@ -1,7 +1,7 @@
 ---
 title: Singapore — Residency & Citizenship Conditions
 created: 2026-09-13
-updated: 2026-10-26
+updated: 2026-11-23
 extended_snapshot: 2026-10-13
 type: entity
 tags: [residence, citizenship, strong_passport, clear_pathway]
@@ -24,7 +24,7 @@ Singapore has one of the world's strongest passports (#1 in many rankings). It i
 | investment_residency | Global Investor Programme (GIP) | Minimum SGD 10,000,000 investment in a new or existing business, or SGD 25,000,000 in a GIP-approved fund. Grants PR directly. ^[https://www.eh-immigration.com/articles/pr-requirements-in-singapore-2026] | Permanent Residence | [[#investment_residency]] |
 | passive_income_residency | Not available | — | — | — |
 | digital_nomad_visa | Not available | — | — | — |
-| highly_skilled_employment | Tech.Pass | Top-tier tech talent (founders, CTOs, senior engineers) — 2-year pass allowing employment with multiple companies, consulting, and starting businesses. | 2 years | [[#highly_skilled_employment]] |
+| highly_skilled_employment | Tech.Pass / ONE Pass (Overseas Networks & Expertise) | Top-tier tech talent (founders, CTOs, senior engineers) — 2-year pass allowing employment with multiple companies, consulting, and starting businesses. | 2 years | [[#highly_skilled_employment]] |
 | startup_entrepreneur | EntrePass | For entrepreneurs. | — | [[#startup_entrepreneur]] |
 | employment_residency | Employment Pass (EP) / S Pass | Working professionals. ^[https://www.one-visa.com/singapore-visa-resources/singapore-permanent-resident-pr-application] | — | [[#employment_residency]] |
 | student_residency | Foreign students studying in Singapore | Foreign students studying in Singapore. ^[https://www.one-visa.com/singapore-visa-resources/singapore-permanent-resident-pr-application] | — | [[#student_residency]] |
@@ -48,6 +48,14 @@ Singapore has one of the world's strongest passports (#1 in many rankings). It i
 - **Path to citizenship**: Not directly; may lead to PR application via Employment Pass or S Pass holder route
 - **Official source**: see sources in frontmatter
 - **Community verdict**: Not yet assessed
+
+### ONE Pass — Overseas Networks & Expertise Pass (talent route, highly_skilled_employment)
+- **Official name**: Overseas Networks & Expertise Pass (ONE Pass)
+- **Conditions**: For top talent in business, arts and culture, sports, academia and research, and AI and tech; candidates meeting the MOM eligibility criteria can apply themselves, or via an employer/appointed agency. ^[https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass/key-facts]
+- **Duration / renewal**: See MOM key facts page.
+- **Path to citizenship**: Not stated on the official page.
+- **Official source**: https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass
+- **Community verdict**: Not yet assessed.
 
 ### startup_entrepreneur
 - **Official name**: EntrePass

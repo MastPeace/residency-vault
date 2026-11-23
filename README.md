@@ -83,7 +83,7 @@ comparable across countries:
 | 1 | `investment_residency` | Golden Visa, RBI — residence for investment |
 | 2 | `passive_income_residency` | Passive-income residence (PT D7, ES NLV, IT Elective, GR FIP) |
 | 3 | `digital_nomad_visa` | Remote-work / nomad visa (PT D8, ES DNV, HR, GE C5) |
-| 4 | `highly_skilled_employment` | EU Blue Card, skilled-migrant permits |
+| 4 | `highly_skilled_employment` | EU Blue Card, skilled-migrant permits, talent routes (Global Talent, ONE Pass, Top-Tier…) |
 | 5 | `startup_entrepreneur` | Startup / founder visa |
 | 6 | `employment_residency` | Standard work-permit residence |
 | 7 | `student_residency` | Student visa + residence |

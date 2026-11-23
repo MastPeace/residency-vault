@@ -32,13 +32,15 @@ page. `category` in the taxonomy below marks the market each type serves best.
 | investment_residency      | residence in exchange for investment (Golden Visa, RBI)       | strong_passport    |
 | passive_income_residency  | residence on passive income — PT D7, ES NLV, IT Elective...   | clear_pathway      |
 | digital_nomad_visa        | remote work / nomad visa — PT D8, ES DNV, HR, ME DNV...       | it_friendly        |
-| highly_skilled_employment | EU Blue Card, DE §18a/51a, NL Highly Skilled Migrant...        | it_friendly        |
+| highly_skilled_employment | highly skilled + talent: EU Blue Card, NL HSM, UK Global Talent, SG ONE Pass, KR Top-Tier, TR Turkuaz... | it_friendly        |
 | startup_entrepreneur      | startup / founder visa                                        | it_friendly        |
 | employment_residency      | standard work permit / residence for employees                | clear_pathway      |
 | student_residency         | student visa + residence                                      | clear_pathway      |
 | family_reunification      | residence through family tie                                  | clear_pathway      |
 | retired_residency         | pension / retirement residence (PT D7-retire, ES Non-Lucr.)   | clear_pathway      |
 | citizenship_by_investment | DIRECT citizenship for investment (TR, UAE... rare)           | strong_passport    |
+
+`highly_skilled_employment` covers BOTH employer-led skilled routes (Blue Card, HSM) AND talent/merit routes (Global Talent, ONE Pass, Top-Tier, Turkuaz Card, Golden Visa talent). One table row per country: join routes with ` / `; give each talent route its own `###` subsection in Per-Program Detail with its own official source. No separate `talent_visa` type.
 
 Rule: EVERY country page that has residence programs fills in a row for each type
 that exists there, with the SAME row schema. If a type does not exist in a country,

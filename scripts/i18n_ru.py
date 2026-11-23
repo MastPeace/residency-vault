@@ -61,7 +61,7 @@ UI = {
     "Asia": "Азия", "Central Africa": "Центральная Африка",
     "Investment residency": "Инвестиционный ВНЖ", "Citizenship by investment": "Гражданство за инвестиции",
     "Passive income": "Пассивный доход", "Retired": "Пенсионеры", "Digital nomad": "Цифровой кочевник", "Employment": "Работа",
-    "Highly skilled": "Квалифицированные специалисты", "Startup / entrepreneur": "Стартап / предприниматель",
+    "Highly skilled": "Квалифицированные специалисты", "Highly skilled & talent": "Квалифицированные специалисты и таланты", "Skilled workers & talent": "Специалисты и таланты", "Startup / entrepreneur": "Стартап / предприниматель",
     "Student": "Студенты", "Family": "Семья",
     # country list
     "Compare Residency & Citizenship by Country | Residency Radar": "ВНЖ и гражданство по странам: сравнение | Residency Radar",

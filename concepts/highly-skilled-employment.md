@@ -1,7 +1,7 @@
 ---
-title: Highly Skilled Employment — Cross-Country Comparison
+title: Highly Skilled Employment & Talent — Cross-Country Comparison
 created: 2026-09-14
-updated: 2026-09-14
+updated: 2026-11-23
 type: concept
 tags: [highly_skilled_employment, blue-card, hsm, skilled-worker, it_friendly]
 category: it_friendly
@@ -12,6 +12,8 @@ last_checked: 2026-10-12
 ## Definition
 
 Highly skilled employment residence — permits for professionals with university degrees or equivalent experience, typically with a binding job offer from a local employer. The EU Blue Card is the flagship pan-European instrument (degree + job offer + salary ≥1.2–1.5× national average), but each country has its own variants: Netherlands Highly Skilled Migrant, UK Skilled Worker, Germany §18g Blue Card, Canada Express Entry, Australia Skilled Independent (189). These programs typically lead to permanent residency and citizenship, making them the most reliable long-term immigration pathway.
+
+This type also includes **talent / merit routes** that need no local employer and are judged on achievements, credentials or an endorsement: UK Global Talent, Singapore ONE Pass, South Korea Top-Tier visa, Türkiye Turkuaz Card, Australia National Innovation visa, UAE Golden Visa (talent), Serbia's "talent" category.
 
 Not to be confused with standard employment residency (see [[employment-residency]]) — these programs have higher salary/qualification bars but faster processing, often no labor market test, and better family benefits.
 

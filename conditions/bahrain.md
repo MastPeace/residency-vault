@@ -1,7 +1,7 @@
 ---
 title: Bahrain — Kingdom of Bahrain
 created: 2026-09-13
-updated: 2026-09-13
+updated: 2026-11-23
 extended_snapshot: 2026-10-11
 type: entity
 tags: [residence, golden-residency, tax, it_friendly, popular_ru]
@@ -24,7 +24,7 @@ Bahrain operates a [[investment-residency|golden residency]] programme (permanen
 | investment_residency | Golden Residency — Property Owner | BD 130,000+ property; BD 200,000 for eGov route | Permanent (10yr renew) | [[#golden-residency-property]] |
 | passive_income_residency | Not available | — | — | — |
 | digital_nomad_visa | Not available | No dedicated DN visa | — | — |
-| highly_skilled_employment | Golden Residency — Employee | 5+ years in Bahrain, BD 2,000/mo avg salary past 5 years | Permanent (10yr renew) | [[#golden-residency-employee]] |
+| highly_skilled_employment | Golden Residency — Employee / Golden Residency — Talented Individuals | 5+ years in Bahrain, BD 2,000/mo avg salary past 5 years | Permanent (10yr renew) | [[#golden-residency-employee]] |
 | startup_entrepreneur | Golden Residency — Talented (entrepreneur) | Incubator endorsement | Permanent (10yr renew) | [[#golden-residency-talent]] |
 | employment_residency | Standard Work Permit | Employer sponsor, labour contract | 1–2 years, renewable | [[#employment-residency]] |
 | student_residency | Student Visa | Enrolment in Bahraini institution | Duration of study | [[#student-residency]] |
@@ -61,9 +61,10 @@ Bahrain operates a [[investment-residency|golden residency]] programme (permanen
 ### Golden Residency — Talented Individuals
 - **Official name**: Golden Residency for Talented Individuals
 - **Conditions**: Nomination by government agency in designated fields, OR PhD certificate (academics), OR higher education degree in priority specialization, OR approval from accredited business incubator (entrepreneurs). ^[https://www.npra.gov.bh/en/services/visas-residence-permit/residence-permits-services/golden-residency]
+- **Documents**: A talent certificate (academic, athletic, entrepreneurial, artists, authors, etc.) is among the required documents; processing time 10 working days. ^[https://www.npra.gov.bh/en/services/visas-residence-permit/residence-permits-services/golden-residency/golden-residence-permit-talented-individuals]
 - **Duration / renewal**: Permanent residency, BD 300 every 10 years. Application fee BD 5.
 - **Path to citizenship**: None.
-- **Official source**: https://www.npra.gov.bh
+- **Official source**: https://www.npra.gov.bh/en/services/visas-residence-permit/residence-permits-services/golden-residency/golden-residence-permit-talented-individuals
 - **Community verdict**: Operational but narrow eligibility.
 
 ### Self-Sponsorship Residence (Property)

@@ -25,7 +25,7 @@ Australia has a strong passport and a large, points-based skilled migration syst
 | investment_residency | BIIP Significant Investor (188C → 888C) — CLOSED | AUD $5,000,000 complying investment; 40 days/yr presence | 4 yr provisional → PR | [[#investment-residency]] |
 | passive_income_residency | Not available | No passive income residence route | — | [[#passive-income-residency]] |
 | digital_nomad_visa | Not available | No DN visa; visitor visa allows remote work for foreign employer | — | [[#digital-nomad-visa]] |
-| highly_skilled_employment | Skilled Independent (189) / Skilled Nominated (190) / Skilled Regional (491) | Points test (min 65, competitive 85+); skills assessment; English | PR (189/190) or provisional (491) | [[#highly-skilled-employment]] |
+| highly_skilled_employment | Skilled Independent (189) / Skilled Nominated (190) / Skilled Regional (491) / National Innovation visa (858) | Points test (min 65, competitive 85+); skills assessment; English. NIV (talent): invitation-only, internationally recognised record of exceptional achievement | PR (189/190) or provisional (491) | [[#highly-skilled-employment]] |
 | startup_entrepreneur | BIIP Entrepreneur stream (188E → 888E) — CLOSED | Closed to new applications; previously required state endorsement | — | [[#startup-entrepreneur]] |
 | employment_residency | Employer Nomination Scheme (186) / SID 482 → 186 TRT | Job offer from Australian employer; occupation on relevant list | PR or work visa → PR | [[#employment-residency]] |
 | student_residency | Student Visa (500) → Graduate Visa (485) → skilled migration | CRICOS enrollment; 485 post-study work for 2–4 years | Course + post-study | [[#student-residency]] |
@@ -60,6 +60,14 @@ Australia has a strong passport and a large, points-based skilled migration syst
 - **Path to citizenship**: 4 years lawful residence including 12 months as PR; max 12 months total absence and max 90 days in final year; English + citizenship test.
 - **Official source**: https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect
 - **Community verdict**: Works well (transparent points system; competitive cutoffs are the main challenge — most invites require 85+).
+
+### National Innovation visa (subclass 858) — talent route (highly_skilled_employment)
+- **Official name**: National Innovation visa (subclass 858)
+- **Conditions**: Invitation-only permanent visa for exceptionally talented migrants: established and emerging leaders with an internationally recognised record of exceptional and outstanding achievement who can contribute in sectors of national importance. Entry is via an Expression of Interest. No points test. ^[https://immi.homeaffairs.gov.au/visas/working-in-australia/visas-for-innovation/national-innovation-visa]
+- **Duration / renewal**: Permanent visa.
+- **Path to citizenship**: Same as other permanent visas (lawful residence rule above).
+- **Official source**: https://immi.homeaffairs.gov.au/visas/working-in-australia/visas-for-innovation/national-innovation-visa
+- **Community verdict**: Not yet assessed.
 
 ### startup_entrepreneur
 - **Official name**: BIIP Entrepreneur stream (188E → 888E) — CLOSED

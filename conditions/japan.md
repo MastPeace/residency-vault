@@ -1,7 +1,7 @@
 ---
 title: Japan — Residency & Citizenship Conditions
 created: 2026-09-14
-updated: 2026-11-02
+updated: 2026-11-23
 extended_snapshot: 2026-10-12
 type: entity
 tags: [residence, citizenship, highly-skilled-professional, strong_passport]
@@ -26,7 +26,7 @@ Japan has the world's strongest passport (typically #1–2 in rankings) and a we
 | investment_residency | Not available (Business Manager Visa serves investors) | ¥30,000,000 capital (2025 reform); full-time employee; no property-for-residency | 1–5 yr status | [[#investment-residency]] |
 | passive_income_residency | Not available | No passive income route; status tied to activity | — | [[#passive-income-residency]] |
 | digital_nomad_visa | Digital Nomad (Designated Activities) | ¥10,000,000/yr income; 6 months; non-renewable; visa-exempt nationals only | 6 months | [[#digital-nomad-visa]] |
-| highly_skilled_employment | Highly Skilled Professional (HSP, 高度専門職) | 70 points → PR in 3 yr; 80 points → PR in 1 yr | 5 yr status | [[#highly-skilled-employment]] |
+| highly_skilled_employment | Highly Skilled Professional (HSP, 高度専門職) / J-Skip | 70 points → PR in 3 yr; 80 points → PR in 1 yr | 5 yr status | [[#highly-skilled-employment]] |
 | startup_entrepreneur | Business Manager Visa (経営・管理) | ¥30,000,000 capital + full-time employee + signed business plan | 1–5 yr | [[#startup-entrepreneur]] |
 | employment_residency | Engineer/Specialist in Humanities (技術・人文知識・国際業務) | Bachelor's degree or 10 yr experience + job offer | 1–5 yr | [[#employment-residency]] |
 | student_residency | Student Visa (留学) | University/language school enrollment; 28 hr/wk work limit | Course duration | [[#student-residency]] |
@@ -64,6 +64,14 @@ Japan has the world's strongest passport (typically #1–2 in rankings) and a we
 - **Path to citizenship**: PR: 1 year (80 pts) or 3 years (70 pts). Naturalization: ~10 years residence; basic Japanese (3rd-grade elementary reading/writing); single nationality required.
 - **Official source**: https://www.isa.go.jp/en/
 - **Community verdict**: Works well (fastest path to PR in Japan; high bar but transparent points system).
+
+### J-Skip — Special Highly Skilled Professional (talent route, highly_skilled_employment)
+- **Official name**: 特別高度人材制度（J-Skip）, Special Highly Skilled Personnel Program, introduced April 2023
+- **Conditions**: Separate from the HSP points system: academic or career background plus annual income above a set level grants HSP status as "special highly skilled personnel". Exact thresholds: see the ISA outline (not re-read here). ^[https://www.moj.go.jp/isa/applications/resources/nyuukokukanri01_00009.html?lang=en]
+- **Duration / renewal**: Period of stay is indefinite; can carry out almost all work activities alongside the HSP Type 1 activity. ^[https://www.moj.go.jp/isa/applications/resources/nyuukokukanri01_00009.html]
+- **Path to citizenship**: Permanent residence after 1 year of residence (official page).
+- **Official source**: https://www.moj.go.jp/isa/applications/resources/nyuukokukanri01_00009.html?lang=en
+- **Community verdict**: Not yet assessed.
 
 ### startup_entrepreneur
 - **Official name**: Business Manager Visa (経営・管理)
@@ -116,7 +124,7 @@ Japan has the world's strongest passport (typically #1–2 in rankings) and a we
 - **Corporate tax**: ~29.74% effective (national + local).
 
 ## IT / Digital Nomad
-Japan has a [[digital-nomad-visa|digital nomad visa]] visa (6 months, ¥10,000,000+ income) but it is short, non-renewable, and not a residence status. The tech ecosystem (Tokyo, Osaka, Fukuoka) is large; HSP category (ii) is tailored to engineers and IT professionals. J-Skip (special HSP for very high earners/researchers) offers 5-year status and PR in 1 year.
+Japan has a [[digital-nomad-visa|digital nomad visa]] visa (6 months, ¥10,000,000+ income) but it is short, non-renewable, and not a residence status. The tech ecosystem (Tokyo, Osaka, Fukuoka) is large; HSP category (ii) is tailored to engineers and IT professionals. J-Skip (special HSP for very high earners/researchers) offers indefinite period of stay and PR in 1 year.
 
 ## Yacht / Maritime
 Japan has extensive coastlines and marinas (Tokyo Bay, Yokohama, Okinawa). Foreign-flagged yachts may visit Japanese ports with proper clearance. Japan Coast Guard oversees maritime matters. No special yacht investor pathway.
