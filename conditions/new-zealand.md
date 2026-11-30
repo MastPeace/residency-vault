@@ -12,7 +12,7 @@ sources:
   - https://www.immigration.govt.nz/about-us/news-centre/final-details-about-changes-to-the-skilled-migrant-category-resident-visa-and-work-to-residence-visa
   - https://nzimmigration.info/dual-citizenship-nz-complete-guide
 country_code: NZ
-last_checked: 2026-11-23
+last_checked: 2026-11-30
 ---
 
 ## Overview
@@ -127,7 +127,7 @@ New Zealand imposed sanctions on Russia in 2022. Visa processing for Russian nat
 - **[rule_change]** Новая Зеландия завершила реформу категорий Skilled Migrant Category и Work to Residence: изменения вступили в силу с 1 июля 2026 года. ^[https://www.envoyglobal.com/news-alert/new-zealand-finalizes-skilled-migrant-category-and-work-to-residence-changes/]
 - **[processing_update]** Новая Зеландия вводит обязательную онлайн-подачу для отдельных категорий виз посетителей и транзитных виз с сентября 2026 года. ^[https://www.envoyglobal.com/news-alert/new-zealand-to-require-online-filing-for-selected-visitor-and-transit-visa-applications/]
 - **[rule_change]** Правительство Новой Зеландии объявило об изменениях в категории Parent Resident Visa: новый процесс отбора Expression of Interest (EOI) вступает в силу в 2026 году. ^[https://www.immigration.govt.nz/about-us/news-centre/changes-to-the-parent-resident-visa-category]
-- **Last monitored**: 2026-11-23
+- **Last monitored**: 2026-11-30
 - 2026-11-23: rule_change: From late 2027 most citizenship applicants must pass a citizenship test. ^[https://www.govt.nz/browse/passports-citizenship-and-identity/nz-citizenship/citizenship-test]
 - 2026-11-23: rule_change: From Dec 2026, Build to Rent projects become an eligible investment under the Active Investor Plus Growth category. ^[https://immigration.govt.nz/about-us/news-centre/new-build-to-rent-investment-option-added-to-active-investor-plus]
 - 2026-11-23: rule_change: From 8 Mar 2027, 17 occupations are removed from the Green List Work to Residence pathway (moving to the Skilled Migrant Category). ^[https://immigration.govt.nz/about-us/news-centre/changes-to-the-green-list-from-march-2027]

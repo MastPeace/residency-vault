@@ -15,7 +15,7 @@ sources:
   - https://www.parlament.gov.rs/upload/archive/files/lat/pdf/zakoni/13_saziv/630-23%20-%20Lat..pdf
   - https://aktivasistem.com/uredbe/Uredba-O-Odredjivanju-Kategorija-Stranaca.pdf
 country_code: RS
-last_checked: 2026-11-23
+last_checked: 2026-11-30
 ---
 
 ## Overview
@@ -141,7 +141,7 @@ Expats report generally smooth processes. Main complaints: bureaucratic delays, 
 
 ## Status
 
-- **Last monitored**: 2026-11-23
+- **Last monitored**: 2026-11-30
 - **Recent changes**: Single Permit system operational. Online application portal (Foreign Nationals' Portal) functioning.
 - **Watch items**: Whether the Uredba categories (talent, investor, startup) are unchanged after the 2023 Law on Foreigners amendments (in force 1 Feb 2024) — not re-verified. EU accession progress. Potential changes to 3-year temporary residence requirement.
 

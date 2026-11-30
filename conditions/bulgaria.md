@@ -1,7 +1,7 @@
 ---
 title: Bulgaria — Bulgaria
 created: 2026-09-13
-updated: 2026-11-23
+updated: 2026-11-30
 extended_snapshot: 2026-10-12
 type: entity
 tags: [residence, citizenship, golden-visa, digital-nomad, tax, popular_ru, clear_pathway]
@@ -12,7 +12,7 @@ sources:
   - https://www.cnbc.com/2026/01/09/bulgaria-digital-nomad-visa.html
   - https://etias.com/articles/bulgaria-launches-digital-nomad-visa-for-remote-workers
 country_code: BG
-last_checked: 2026-11-23
+last_checked: 2026-11-30
 ---
 
 ## Overview
@@ -199,7 +199,8 @@ Bulgaria is an EU member (since 2007) and full Schengen member since January 202
 - Golden Visa fund route (€512,000) is more expensive than comparable programs
 
 ## Status
-- **Last monitored**: 2026-11-23
+- **Last monitored**: 2026-11-30
+- 2026-11-30: rule_change: Parliament adopted amendments to Single Residence and Work Permit regime (November 2026): maximum processing time reduced to 2 months, simplified employer change procedure, applications can be submitted from within Bulgaria without exiting for a new D visa. ^[https://relocations.moveoneinc.com/post/move-one-relocations-insider-bulgaria-changes-to-single-residence-and-work-permits]
 - 2026-11-23: rule_change: Parliament adopted Foreigners Act amendments on 18 Nov 2026: permanent residence is revoked if the holder spends less than 6 months and 1 day per year in Bulgaria; golden-visa investors are exempt. ^[https://oknobg.com/en/blog/bulgaria-parliament-adopts-foreigners-act-amendments-residence-permits]
 - **Recent changes**: Digital Nomad Visa launched Dec 2025. Full Schengen membership Jan 2025. Golden Visa thresholds unchanged.
 - **Watch items**: Monitor DN visa uptake and any processing practice developments. Track Golden Visa policy stability.

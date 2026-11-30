@@ -11,7 +11,7 @@ sources:
   - https://www.oecd.org/content/dam/oecd/en/topics/policy-issue-focus/aeoi/turks-caicosislands-residency.pdf
   - https://www.gov.tc/
 country_code: TC
-last_checked: 2026-11-23
+last_checked: 2026-11-30
 ---
 
 ## Overview
@@ -173,7 +173,7 @@ The Turks and Caicos Islands is a small, affluent British Overseas Territory sou
 - Small, tourism-concentrated job market; hurricane exposure
 
 ## Status
-- **Last monitored**: 2026-11-23
+- **Last monitored**: 2026-11-30
 - 2026-11-23: rule_change: Parliament passed the Immigration Bill 2026: investment-based permanent residence is replaced by a renewable 25-year permit, and the path to permanent residence lengthens to 20 years; effective 1 Dec 2026. ^[https://bridges.global/news/turks-caicos-investor-permit-25-years]
 - **Recent changes**: No material change recorded in 2025–26.
 - **Watch items**: PRC threshold publication; any move toward a formal investor-residence scheme.

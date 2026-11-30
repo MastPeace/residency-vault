@@ -1,7 +1,7 @@
 ---
 title: Brazil — Residency & Citizenship Conditions
 created: 2026-09-13
-updated: 2026-09-13
+updated: 2026-11-30
 extended_snapshot: 2026-10-12
 type: entity
 tags: [residence, citizenship, investment, digital-nomad, tax, mercosur]
@@ -12,7 +12,7 @@ sources:
   - https://www.gov.br/mj/pt-br/assuntos/noticias/2023
   - https://brasiltax.com/blog/en-digital-nomad-visa-brazil
 country_code: BR
-last_checked: 2026-11-23
+last_checked: 2026-11-30
 ---
 
 ## Overview
@@ -130,7 +130,7 @@ Russian passport holders need a visa for Brazil (e-visa available since 2025). D
 VIPER is one of the most competitive investment residencies in Latin America with a clear path to permanent status and citizenship. VITEM XIV is cheap and increasingly popular. Bureaucracy remains the main friction: apostilles, certified translations, and processing times. Banking system accessible to residents.
 
 ## Status
-- **Last monitored**: 2026-11-23
+- **Last monitored**: 2026-11-30
 - **Recent changes**: MigranteWeb digital platform rollout (2026). VITEM XIV in-country conversion option. E-visa requirement for US/Canada/Australia travelers.
 ## Country Snapshot
 
@@ -217,6 +217,11 @@ _Coverage: 53/55 fields. Only facts verifiable against official sources or publi
 | Quality of life | World Happiness rank | rank 32, score 6.63 (WHR 2025) | [source](https://worldhappiness.report/ed/2025) — hard/official |
 | Quality of life | Expat friendliness | rank 12 of 53 (InterNations Expat Insider 2024) | [source](https://www.internations.org/expat-insider/2024/) — soft/estimate |
 | Quality of life | Local language need | EF EPI rank 70 of 113 (score 491, low proficiency); Portuguese essential, English not widely spoken | [source](https://www.ef.com/wwen/epi/) — hard/official |
+
+## Status
+- **Last monitored**: 2026-11-30
+- 2026-11-30: rule_change: MFA published new Consular Regulation (Portaria MRE No. 707, 23 Nov 2026) — 400-page document effective 15 December 2026, governing visa issuance, passports, document legalisation, and citizenship matters at all Brazilian consulates abroad. ^[https://www.visahq.news/2026-11-23/br/brazil-publishes-sweeping-new-consular-regulation-visa-and-passport-procedures-set-to-change-from-15-december]
+- **Watch items**: Monitor implementation of new consular regulation after Dec 15.
 
 ## Country Card
 
