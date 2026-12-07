@@ -12,7 +12,7 @@ sources:
   - https://www.periodico26.cu/index.php/en/cuba-news-2/25548-new-immigration-foreigners-and-citizenship-laws-transform-cuba-s-migration-system
   - https://www.expatfocus.com/cuba/guide/cuba-citizenship
 country_code: CU
-last_checked: 2026-11-30
+last_checked: 2026-12-07
 ---
 
 ## Overview
@@ -175,7 +175,7 @@ Cuba is the largest Caribbean island, a one-party communist state with a state-c
 - 2026 reform tightened the 120-day presence requirement
 
 ## Status
-- **Last monitored**: 2026-11-30
+- **Last monitored**: 2026-12-07
 - 2026-11-30: new_program: New Foreign Investment Law (Ley de Inversión Extranjera) published 29 Nov 2026 — Art. 11 grants foreign investors with Cuban citizenship the immigration status of "Investors and Entrepreneurs," equating their rights with those of Cuban residents. ^[https://en.cibercuba.com/noticias/2026-11-29-u1-e207888-s27061-nid346926-nueva-ley-inversion-extranjera-cuba-somete]
 - 2026-11-23: rule_change: Migration Laws 171, 172 and 173 in force from 1 Nov 2026: the 24-month-abroad rule abolished; 'effective migration residency' introduced. ^[https://guiacubana.com/en/guias/ley-migracion-cuba-2026.html]
 - **Recent changes**: New Immigration, Foreigners, and Citizenship Laws (reported May 2026; most provisions effective 180 days later). 180-day presence rule for effective residency.

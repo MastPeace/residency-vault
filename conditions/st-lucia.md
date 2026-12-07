@@ -13,7 +13,7 @@ sources:
   - https://slu.lc/floissacfleming/pdf/CBI%20Regulations%20Sch%202.pdf
   - https://www.globalcitizensolutions.com/saint-lucia-citizenship-by-investment
 country_code: LC
-last_checked: 2026-11-30
+last_checked: 2026-12-07
 ---
 
 ## Overview
@@ -169,7 +169,7 @@ Saint Lucia is a Windward Islands nation known for the Pitons, volcanic beaches,
 - Small economy, tourism-dependent
 
 ## Status
-- **Last monitored**: 2026-11-30
+- **Last monitored**: 2026-12-07
 - 2026-11-23: rumor: St Lucia has not yet published its response to the EU's CBI demand; negotiations continue. ^[https://frederick-capital.com/news/regulation/st-lucia-keeps-eu-cip-letter-private-charts-own-course]
 - **Recent changes**: NEF floor raised to $240,000 under the 2024 Caribbean MoU; Citizenship Act amended Jun 2024 (descent for diaspora).
 - **Watch items**: Processing-time reduction; further regional CBI price harmonisation.

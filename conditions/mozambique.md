@@ -12,7 +12,7 @@ sources:
   - http://multiplecitizenship.com/wscl/ws_MOZAMBIQUE.html
   - https://evisa.gov.mz/investment-visa.html
 country_code: MZ
-last_checked: 2026-11-30
+last_checked: 2026-12-07
 ---
 
 ## Overview
@@ -184,7 +184,7 @@ Mozambique is a long Lusophone country on the Indian Ocean coast of Southeast Af
 - Low median incomes and limited infrastructure outside Maputo
 
 ## Status
-- **Last monitored**: 2026-11-30
+- **Last monitored**: 2026-12-07
 - 2026-11-23: rule_change: Residence permits are now issued only until the work-permit expiry date; renewing a work permit requires leaving Mozambique. ^[https://fragomen.com/insights/departure-now-required-for-work-permit-renewals-after-government-changes-how-residence-permit-expiries-are-calculated.html]
 - 2026-11-23: rumor: President announced a golden-visa law amendment on 10 Nov 2026; thresholds and details not yet published. ^[https://frederick-capital.com/news/programme-news/mozambique-golden-visa-law-amended-no-thresholds-yet]
 - **Recent changes**: eVisa rollout (evisa.gov.mz) simplified entry for many nationalities.

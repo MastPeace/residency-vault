@@ -11,7 +11,7 @@ sources:
   - https://cip.gov.ag/citizenship
   - https://nomad.gov.ag/ui/ndrVisa.php
 country_code: AG
-last_checked: 2026-11-30
+last_checked: 2026-12-07
 ---
 
 ## Overview
@@ -192,7 +192,7 @@ Antigua & Barbuda is a twin-island eastern Caribbean nation and one of the five 
 - Small island economy; limited job market outside tourism/finance
 - Hurricane risk; infrastructure vulnerability
 ## Status
-- **Last monitored**: 2026-11-30
+- **Last monitored**: 2026-12-07
 - 2026-11-30: suspension: St Kitts & Nevis and Antigua & Barbuda officially agreed to wind down CBI programmes by 2030; EU demanded closure by 1 June 2028 to preserve Schengen visa-free access. ^[https://www.linkedin.com/pulse/caribbean-citizenship-investment-closing-window-investors-veqoe]
 - **Recent changes (26-10)**: CIP amendments — annual financial audits, biennial operational audits, 30-day physical residency for applicants. ^[https://antiguaobserver.com/annual-audits-30-day-residency-among-cip-amendments/]
 - **Watch items**: CIP wind-down timeline (EU demands June 2028; Antigua proposed 2030 extension).

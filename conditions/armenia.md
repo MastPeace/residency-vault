@@ -12,7 +12,7 @@ sources:
   - http://diaspora.gov.am/en/pages/121
   - https://en.wikipedia.org/wiki/Armenian_citizenship
 country_code: AM
-last_checked: 2026-11-30
+last_checked: 2026-12-07
 ---
 
 ## Overview
@@ -110,7 +110,7 @@ Expats report Armenia as welcoming and affordable. Yerevan has a growing interna
 
 ## Status
 
-- **Last monitored**: 2026-11-30
+- **Last monitored**: 2026-12-07
 - 2026-11-23: rule_change: Residence permit applications move to the mcs-permits.am electronic platform under Law HO-11-N (from 1 Nov 2026); the special 10-year status is closed to new applicants. ^[https://citizeo.com/resources/briefings/armenia-residence-reform]
 - **Recent changes (26-10)**: Nov 1, 2026 reform confirmed — applications online-only via the unified electronic platform; permanent residence requires 3 years of temporary status; annual quotas and biometric cards introduced; decision term stays 30 days. ^[https://onebusiness.am/en/armenia/vnzh/novye-pravila-2026]
 - [2026-11-02] State duty for temporary residence set at 150,000 dram ($414), permanent residence at 250,000 dram ($690); applications via new electronic system; 30-day processing. ^[https://internationalinvestment.biz/en/migration/8907-how-to-get-a-residence-permit-in-armenia-in-2026-what-changes-from]

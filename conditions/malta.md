@@ -12,7 +12,7 @@ sources:
   - https://www.ccmalta.com/publications/malta-golden-visa
   - https://workvisa.guide/blog/malta-golden-visa
 country_code: MT
-last_checked: 2026-11-30
+last_checked: 2026-12-07
 ---
 
 ## Overview
@@ -210,7 +210,7 @@ Malta is the smallest EU member state — a Mediterranean island nation with ful
 - Infrastructure strain and construction pressure from rapid population growth
 
 ## Status
-- **Last monitored**: 2026-11-30
+- **Last monitored**: 2026-12-07
 - 2026-11-23: rule_change: From 1 Jan 2027 Malta's four individual tax-residence programmes merge into one; the minimum annual tax rises from €15,000 to €35,000, with tighter asset thresholds. ^[https://chambers.com/articles/maltas-individual-tax-programmes-the-final-opportunity-to-benefit-from-the-existing-tax-rules-befo]
 - **Recent changes**: ECJ struck down citizenship-by-investment (April 2025). MPRP (permanent residency) remains operational and unaffected by CBI ruling. No major 2026 changes to MPRP.
 - **Watch items**: Monitor ECJ ruling impact on existing CBI holders. Track any MPRP fee/investment threshold adjustments.

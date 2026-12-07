@@ -14,7 +14,7 @@ sources:
   - https://getgoldenvisa.com/portugal-golden-visa-program
   - https://www.globalcitizensolutions.com/portugal-golden-visa-changes
 country_code: PT
-last_checked: 2026-11-30
+last_checked: 2026-12-07
 ---
 
 ## Overview
@@ -250,7 +250,7 @@ Portugal is a southern European country on the Iberian Peninsula, bordered by Sp
 
 ## Status
 - 2026-11-16: Governing parties proposed stricter Golden Visa fund rules (Nov 6): higher domestic investment requirements, new €250,000 social care route, research contribution threshold halved. ^[https://getgoldenvisa.com/portugals-governing-parties-propose-stricter-golden-visa-fund-rules-new-e250k-route]
-- **Last monitored**: 2026-11-30
+- **Last monitored**: 2026-12-07
 - 2026-11-30: rule_change: Parliament approved 2027 budget on 24 Nov 2026 confirming Golden Visa overhaul: fund investments stay €500,000 but share in Portuguese companies raised from 60% to 70%; research contribution threshold halved from €500,000 to €250,000; new €250,000 social infrastructure route created. New rules apply to applications after 1 May 2027. ^[https://uglobal.com/blog/portugal-greenlights-2027-budget-major-overhaul-of-golden-visa-program-ahead/]
 - **Recent changes (26-10)**: In-country route to a study permit without a prior residence visa revoked for higher-education students, vocational students and interns under the new immigration law. ^[https://www.growinportugal.com/news/portugal-quietly-closes-the-professional-course-residency-ro-2026-10-18]
 - **Processing (26-10)**: AIMA ~30,000 biometric appointments scheduled; 6,000 of ~46,000 pending Golden Visa applications processed as of Oct 2026. ^[https://getgoldenvisa.com/portugal-golden-visa-processing-update-where-aimas-backlog-stands-in-october-2026]
